@@ -25,8 +25,8 @@ The goal is to rebuild my JavaScript fundamentals through hands-on practice, sma
 - [x] #43 super
 - [x] #44 Getters & Setters
 - [x] #45 Destructuring
-- [ ] #46 Nested Objects
-- [ ] #47 Arrays of Objects
+- [x] #46 Nested Objects
+- [x] #47 Arrays of Objects
 - [ ] #48 Sorting
 - [ ] #49 Shuffle an Array
 - [ ] #50 Dates
