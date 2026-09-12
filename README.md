@@ -27,17 +27,17 @@ The goal is to rebuild my JavaScript fundamentals through hands-on practice, sma
 - [x] #45 Destructuring
 - [x] #46 Nested Objects
 - [x] #47 Arrays of Objects
-- [ ] #48 Sorting
-- [ ] #49 Shuffle an Array
-- [ ] #50 Dates
-- [ ] #51 Closures
-- [ ] #52 setTimeout()
-- [ ] #53 Digital Clock
-- [ ] #54 Stopwatch
-- [ ] #55 ES6 Modules
-- [ ] #56 Asynchronous Code
-- [ ] #57 Error Handling
-- [ ] #58 Calculator
+- [x] #48 Sorting
+- [x] #49 Shuffle an Array
+- [x] #50 Dates
+- [x] #51 Closures
+- [x] #52 setTimeout()
+- [x] #53 Digital Clock
+- [x] #54 Stopwatch
+- [x] #55 ES6 Modules
+- [x] #56 Asynchronous Code
+- [x] #57 Error Handling
+- [x] #58 Calculator
 - [ ] #59 DOM
 - [ ] #60 Element Selectors
 - [ ] #61 DOM Navigation
