@@ -7,7 +7,7 @@
 
 const hello = (name, age) => console.log(`Hello, ${name}! You are ${age} years old`);
 
-hello("LeangYi", 20);
+hello("Messi", 20);
 
 // setTimeout(() => console.log("I love you!"),3000);
 
@@ -23,4 +23,22 @@ console.log(evenNum);
 console.log(oddNum);
 console.log(total);
 
+
+// 1. Single parameter + implicit return
+const double = x => x * 2;
+
+// 2. Multiple parameters + implicit return
+const add = (a, b) => a + b;
+
+// 3. No parameters (parentheses required)
+const getGreeting = () => "Hello";
+
+// 4. Block body (explicit `return` required)
+const formatScore = (name, score) => {
+    const label = score >= 80 ? "Pass" : "Review";
+    return `${name}: ${label}`;
+};
+
+// 5. Returning an object literal (wrap in parentheses)
+const makeItem = (id, title) => ({ id, title, done: false });
 

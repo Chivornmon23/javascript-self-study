@@ -6,15 +6,16 @@
 //      3. Interacting with databases
 
 hello(stfu);
-goodBye;
+goodBye(stfu);
 
 function hello(callback){
     console.log("Hello!");
     callback();
 }
 
-function goodBye(){
+function goodBye(callback){
     console.log("Good bye!")
+    callback();
 }
 
 function stfu(){
@@ -22,6 +23,7 @@ function stfu(){
 }
 
 sum(displayPage, 2, 2)
+
 function sum(callback, x, y){
     let result = x+y;
     callback(result);

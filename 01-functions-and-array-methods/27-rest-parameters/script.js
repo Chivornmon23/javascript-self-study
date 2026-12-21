@@ -2,7 +2,7 @@
 //      number of arguments by bundling them into an array
 
 //      Spread = expands an array into seperate elements 
-//      rest = bundles seperate elements into an arrau
+//      rest = bundles seperate elements into an array
 
 function combineStrings(...strings){
     return strings.join(" ");
