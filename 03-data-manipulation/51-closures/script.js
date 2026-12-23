@@ -4,12 +4,31 @@
 //      Allow for private variables and state maintenance 
 //      used frequently in JS frameworks: React, Vue, Angula
 
-function outer(){
-    let message = "hello";
+function createCounter(start = 0){
+    let count = start;
 
-    function inner(){
-        console.log(message)
+    return {
+        increment(){
+            count += 1; 
+            return count;
+        },
+        value(){
+            return count;
+        }
+    };
+};
+const counter = createCounter(10);
+console.log(counter.increment());
+console.log(counter.increment());
+console.log(counter.value());
+
+function makeGreeter(greeting){
+    return{
+        sayHi(name){
+            return `${greeting}, ${name}!`
+        }
     }
-    inner();
 }
-outer();
+const sayHello = makeGreeter("Yo"); 
+console.log(sayHello.sayHi("Limey"));
+console.log(sayHello.sayHi("Limey my love"))
