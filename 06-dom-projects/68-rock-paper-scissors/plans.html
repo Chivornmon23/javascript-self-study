@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Plans - Rock Paper Scissors</title>
+    <link rel="stylesheet" href="./plan_style.css">
+</head>
+<body>
+
+    <h1>Upgrade Your Game</h1>
+    <p class="subtitle">Choose a plan to buy more chances and keep playing.</p>
+    <p class="subtitle">Current chances: <span id="limitCount">5</span></p>
+    
+    <div class="plans-grid">
+        <div class="card">
+            <div>
+                <h2 class="plan-name">Starter</h2>
+                <div class="price">$0 <span>/ forever</span></div>
+                <p class="desc">Try out Rock, Paper, Scissors.</p>
+                <ul class="features">
+                    <li>5 free chances to start</li>
+                    <li>Standard game modes</li>
+                    <li>Basic score tracking</li>
+                </ul>
+            </div>
+            <button type="button" class="btn" disabled>Current Plan</button>
+        </div>
+
+        <div class="card popular">
+            <div>
+                <span class="badge">Most Popular</span>
+                <h2 class="plan-name">Pro Pack</h2>
+                <div class="price">$2 <span>/ one-time</span></div>
+                <p class="desc">Keep your winning streak alive.</p>
+                <ul class="features">
+                    <li>+25 extra chances</li>
+                    <li>No waiting period</li>
+                    <li>Save high score locally</li>
+                </ul>
+            </div>
+            <button type="button" class="btn buy-green" onclick="buyPlan(25)">Get 25 Chances</button>
+        </div>
+
+        <div class="card">
+            <div>
+                <h2 class="plan-name">Ultra</h2>
+                <div class="price">$5 <span>/ one-time</span></div>
+                <p class="desc">Play as much as you want.</p>
+                <ul class="features">
+                    <li>+999 extra chances</li>
+                    <li>Instant rematch button</li>
+                    <li>Full bragging rights</li>
+                </ul>
+            </div>
+            <button type="button" class="btn buy-blue" onclick="buyPlan(999)">Get 999 Chances</button>
+        </div>
+    </div>
+
+    <a href="index.html" class="back-btn">Back to Game</a>
+
+    <script src="./plan_script.js"></script>
+
+</body>
+</html>

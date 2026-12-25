@@ -1,0 +1,146 @@
+body {
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    font-weight: bold;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    color: hsl(0, 0%, 20%);
+    padding: 30px 20px;
+}
+
+h1 {
+    font-size: 3.5rem;
+    color: hsl(0, 0%, 20%);
+    margin: 10px 0;
+    text-align: center;
+}
+
+.subtitle {
+    font-size: 1.2rem;
+    margin: 0 0 30px 0;
+    text-align: center;
+}
+
+.plans-grid {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+    max-width: 1200px;
+    width: 100%;
+}
+
+.card {
+    background: white;
+    border: 2px solid hsl(0, 0%, 20%);
+    border-radius: 10px;
+    padding: 24px;
+    width: 260px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.card.popular {
+    border: 3px solid rgb(0, 157, 0);
+}
+
+.badge {
+    display: inline-block;
+    background-color: rgb(0, 157, 0);
+    color: white;
+    font-size: 0.9rem;
+    padding: 4px 10px;
+    border-radius: 12px;
+    margin-bottom: 10px;
+}
+
+.plan-name {
+    font-size: 1.8rem;
+    margin: 6px 0;
+}
+
+.price {
+    font-size: 2.2rem;
+    margin: 10px 0;
+}
+
+.price span {
+    font-size: 1rem;
+    color: hsl(0, 0%, 40%);
+}
+
+.desc {
+    font-size: 1rem;
+    margin: 0 0 16px 0;
+    color: hsl(0, 0%, 35%);
+}
+
+.features {
+    list-style: none;
+    padding: 0;
+    margin: 0 0 24px 0;
+    text-align: left;
+    font-size: 1rem;
+}
+
+.features li {
+    margin: 8px 0;
+}
+
+.features li::before {
+    content: "✓ ";
+    color: green;
+}
+
+.btn {
+    font-family: inherit;
+    font-size: 1em;
+    font-weight: 500;
+    padding: 10px 14px;
+    border-radius: 12px;
+    border: none;
+    color: white;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+.btn.buy-green {
+    background-color: rgb(0, 157, 0);
+}
+
+.btn.buy-green:hover {
+    background-color: rgb(0, 111, 0);
+}
+
+.btn.buy-blue {
+    background-color: blue;
+}
+
+.btn.buy-blue:hover {
+    background-color: hsl(200, 100%, 70%);
+    color: hsl(0, 0%, 20%);
+}
+
+.btn:disabled {
+    background-color: hsl(0, 0%, 60%);
+    cursor: not-allowed;
+}
+
+.back-btn {
+    margin-top: 30px;
+    text-decoration: none;
+    background-color: rgb(216, 79, 0);
+    color: white;
+    padding: 10px 18px;
+    border-radius: 12px;
+    font-size: 1rem;
+    font-weight: 500;
+    transition: background-color 0.2s ease;
+}
+
+.back-btn:hover {
+    background-color: rgb(136, 10, 1);
+}

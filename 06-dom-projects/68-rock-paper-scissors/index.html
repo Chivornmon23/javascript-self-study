@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rock-Paper-Scissors</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+    <h1>Rock - Paper - Scissors</h1>
+    
+    <div class="choices">
+        <button type="button" class="choice-btn" onclick="playGame('scissors')">✌️</button>
+        <button type="button" class="choice-btn" onclick="playGame('paper')">🖐️</button>
+        <button type="button" class="choice-btn" onclick="playGame('rock')">👊</button>
+    </div>
+
+    <div id="playerDisplay">Player: </div>
+    <div id="computerDisplay">Computer: </div>
+    <div id="resultDisplay"></div>
+
+    <div class="scoreDisplay"> Limit: 
+        <span id="limitDisplay">2</span>
+    </div>
+    <div class="scoreDisplay"> Player score: 
+        <span id="playerScoreDisplay">0</span>
+    </div>
+
+    <div class="scoreDisplay"> Computer score: 
+        <span id="computerScoreDisplay">0</span>
+    </div>
+
+    <div id="limitModal" class="modal" hidden>
+        <div class="modal-content">
+            <h2>Out of Limits</h2>
+            <p>You are running out of limits. Check the plans to buy limits</p>
+            <button id="closeModalBtn">Close</button>
+            <button type="button" id="viewPlansBtn">Check Plans</button>
+        </div>
+    </div>
+
+    <script src="./script.js"></script>
+</body>
+</html>
